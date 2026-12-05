@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bharat Nivora - Registration</title>
+<style>
+body{font-family:Arial,sans-serif;background:#eef3fa;padding:20px}
+.box{max-width:420px;margin:30px auto;background:white;padding:25px;border-radius:12px}
+h2{text-align:center;color:#073b70}
+input,button{width:100%;padding:13px;margin:10px 0;box-sizing:border-box}
+button{background:#087b52;color:white;border:0;border-radius:6px}
+</style>
+</head>
+<body>
+<div class="box">
+<h2>🇮🇳 Bharat Nivora</h2>
+<p style="text-align:center">नागरिक पंजीकरण / Citizen Registration</p>
+<form id="registerForm">
+<input placeholder="पूरा नाम / Full Name" required>
+<input type="tel" placeholder="मोबाइल नंबर / Mobile Number" pattern="[0-9]{10}" required>
+<input type="email" placeholder="ईमेल पता / Email Address" required>
+<input type="password" placeholder="पासवर्ड / Password" minlength="8" required>
+<button type="submit">रजिस्टर करें / Register</button>
+</form>
+<p style="text-align:center">पहले से अकाउंट है? / Already have an account?</p>
+</div>
+<script>
+document.getElementById("registerForm").addEventListener("submit",function(e){
+e.preventDefault();
+alert("पंजीकरण सुविधा जल्द शुरू होगी / Registration coming soon!");
+});
+</script>
+</body>
+</html>
