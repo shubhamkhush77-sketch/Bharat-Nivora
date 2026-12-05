@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bharat Nivora - Complaint</title>
+<style>
+body{font-family:Arial;background:#eef3fa;margin:0;padding:20px}
+.box{max-width:520px;margin:25px auto;background:white;padding:25px;border-radius:12px}
+h2{color:#073b70;text-align:center}
+input,select,textarea,button{width:100%;padding:13px;margin:9px 0;box-sizing:border-box;border:1px solid #ccc;border-radius:6px}
+button{background:#087b52;color:white;border:0;font-size:16px}
+p{line-height:1.6}
+</style>
+</head>
+<body>
+<div class="box">
+<h2>🇮🇳 Bharat Nivora</h2>
+<h3>शिकायत दर्ज करें / Submit Complaint</h3>
+<form id="complaintForm">
+<label>नाम / Full Name</label>
+<input type="text" placeholder="अपना नाम लिखें / Enter your name" required>
+
+<label>मोबाइल नंबर / Mobile Number</label>
+<input type="tel" pattern="[0-9]{10}" placeholder="10 अंकों का नंबर / 10-digit number" required>
+
+<label>जिला / District</label>
+<input type="text" placeholder="जिला लिखें / Enter district" required>
+
+<label>समस्या की श्रेणी / Complaint Category</label>
+<select required>
+<option value="">चुनें / Select</option>
+<option>सरकारी योजना / Government Scheme</option>
+<option>शिक्षा / Education</option>
+<option>स्वास्थ्य / Healthcare</option>
+<option>पेंशन / Pension</option>
+<option>राशन / Ration</option>
+<option>अन्य / Other</option>
+</select>
+
+<label>समस्या का विवरण / Description</label>
+<textarea rows="5" placeholder="अपनी समस्या विस्तार से लिखें / Describe your problem" required></textarea>
+
+<button type="submit">शिकायत भेजें / Submit Complaint</button>
+</form>
+<p id="message"></p>
+</div>
+<script>
+document.getElementById("complaintForm").addEventListener("submit",function(e){
+e.preventDefault();
+document.getElementById("message").textContent=
+"धन्यवाद! / Thank you! शिकायत प्रणाली जल्द सक्रिय होगी / Complaint system is coming soon.";
+});
+</script>
+</body>
+</html>
