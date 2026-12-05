@@ -1,123 +1,63 @@
 <!DOCTYPE html>
 <html lang="hi">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bharat Nivora | भारत की अपनी आवाज़</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      color: #202b3c;
-      background: #f5f7fb;
-    }
-    header {
-      background: #123c68;
-      color: white;
-      padding: 22px 16px;
-      text-align: center;
-    }
-    header h1 { margin: 0; font-size: 30px; }
-    header p { margin: 8px 0 0; }
-    nav {
-      background: white;
-      padding: 14px;
-      text-align: center;
-    }
-    nav a {
-      display: inline-block;
-      margin: 6px 9px;
-      color: #123c68;
-      text-decoration: none;
-      font-weight: bold;
-    }
-    .hero {
-      background: #e5effb;
-      text-align: center;
-      padding: 48px 18px;
-    }
-    .hero h2 { font-size: 28px; margin: 0 0 12px; }
-    .hero p { line-height: 1.6; }
-    main { max-width: 1000px; margin: auto; padding: 24px 16px; }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 16px;
-    }
-    .card {
-      background: white;
-      padding: 22px;
-      border-radius: 12px;
-      box-shadow: 0 2px 10px #0000000d;
-    }
-    .card h3 { color: #123c68; margin-top: 0; }
-    .card p { line-height: 1.5; }
-    .section-title { margin: 30px 0 16px; }
-    footer {
-      background: #123c68;
-      color: white;
-      text-align: center;
-      padding: 22px;
-      margin-top: 30px;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bharat Nivora | नागरिक सहायता मंच</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f4f7fb;color:#172033}
+header{background:#073b70;color:white;padding:22px 15px;text-align:center}
+header h1{margin:0;font-size:30px}
+header p{margin:8px 0 0}
+nav{background:#fff;padding:14px;text-align:center}
+nav a{color:#073b70;text-decoration:none;margin:8px;font-weight:bold}
+.hero{text-align:center;padding:55px 18px;background:#e4efff}
+.hero h2{font-size:28px;color:#073b70}
+.hero p{line-height:1.8}
+.btn{display:inline-block;background:#087b52;color:white;padding:13px 22px;border-radius:7px;text-decoration:none;margin-top:12px}
+section{padding:28px 18px;max-width:950px;margin:auto}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
+.card{background:white;padding:22px;border-radius:12px;box-shadow:0 2px 10px #0001}
+.card h3{color:#073b70}
+footer{background:#073b70;color:white;text-align:center;padding:20px}
+</style>
 </head>
 <body>
-  <header>
-    <h1>भारत निरवोरा</h1>
-    <p>Bharat Nivora — भारत की अपनी आवाज़, अपने लोगों के लिए</p>
-  </header>
-
-  <nav>
-    <a href="#shops">दुकानें</a>
-    <a href="#skills">कौशल और काम</a>
-    <a href="#jobs">रोजगार</a>
-    <a href="#problems">जनसमस्याएँ</a>
-    <a href="#development">गाँव का विकास</a>
-  </nav>
-
-  <section class="hero">
-    <h2>अपने क्षेत्र को जोड़ें, आगे बढ़ाएँ</h2>
-    <p>स्थानीय दुकानों, हुनरमंद लोगों, रोजगार और जनसमस्याओं के लिए एक साझा डिजिटल मंच।</p>
-  </section>
-
-  <main>
-    <h2 class="section-title">हमारा मंच</h2>
-    <div class="grid">
-      <section class="card" id="shops">
-        <h3>स्थानीय दुकानें</h3>
-        <p>अपने आसपास की दुकानों और उनकी सेवाओं को खोजें।</p>
-      </section>
-      <section class="card" id="skills">
-        <h3>हुनर और सेवाएँ</h3>
-        <p>इलेक्ट्रीशियन, प्लंबर, मिस्त्री, दर्जी और अन्य हुनरमंद लोगों से जुड़ें।</p>
-      </section>
-      <section class="card" id="jobs">
-        <h3>काम और रोजगार</h3>
-        <p>स्थानीय काम और रोजगार के अवसरों की जानकारी पाएँ।</p>
-      </section>
-      <section class="card" id="problems">
-        <h3>जनसमस्याएँ उठाएँ</h3>
-        <p>सड़क, पानी, बिजली, स्कूल और अस्पताल से जुड़ी समस्याएँ सामने लाएँ।</p>
-      </section>
-      <section class="card" id="development">
-        <h3>गाँव का विकास</h3>
-        <p>अपने क्षेत्र की जरूरतों और विकास से जुड़ी जानकारी साझा करें।</p>
-      </section>
-      <section class="card">
-        <h3>सरकारी योजनाएँ</h3>
-        <p>जनकल्याणकारी योजनाओं की जानकारी और आधिकारिक स्रोतों तक पहुँचें।</p>
-      </section>
-    </div>
-    <p style="text-align:center;margin-top:30px;">
-      <strong>एक मंच — अनेक आवाज़ें — बेहतर भारत</strong>
-    </p>
-  </main>
-
-  <footer>
-    <p>Bharat Nivora</p>
-    <p>यह एक स्वतंत्र नागरिक मंच है, सरकारी वेबसाइट नहीं।</p>
-  </footer>
+<header>
+<h1>🇮🇳 Bharat Nivora</h1>
+<p>हर नागरिक की आवाज़, सहायता और सम्मान</p>
+</header>
+<nav>
+<a href="#home">होम</a>
+<a href="#help">नागरिक सहायता</a>
+<a href="#schemes">सरकारी योजनाएँ</a>
+<a href="#about">हमारे बारे में</a>
+</nav>
+<div class="hero" id="home">
+<h2>आपकी समस्या, हमारी पहल</h2>
+<p>नागरिकों को सही जानकारी, सरकारी योजनाओं और सहायता तक पहुँचाने का एक डिजिटल प्रयास।</p>
+<a class="btn" href="#help">सहायता प्राप्त करें</a>
+</div>
+<section id="help">
+<h2>नागरिक सहायता</h2>
+<div class="cards">
+<div class="card"><h3>शिकायत एवं समस्या</h3><p>अपनी समस्या साझा करने के लिए आगे बढ़ें।</p></div>
+<div class="card"><h3>सरकारी योजनाएँ</h3><p>सरकारी योजनाओं की जानकारी प्राप्त करें।</p></div>
+<div class="card"><h3>जरूरी सेवाएँ</h3><p>नागरिक सेवाओं की जानकारी पाएँ।</p></div>
+</div>
+</section>
+<section id="schemes">
+<h2>हमारा उद्देश्य</h2>
+<p>भारत के आम नागरिकों तक उपयोगी जानकारी और सहायता पहुँचाना।</p>
+</section>
+<section id="about">
+<h2>हमारे बारे में</h2>
+<p>Bharat Nivora एक नागरिक सहायता और जन-जागरूकता मंच बनाने की पहल है।</p>
+</section>
+<footer>
+<p>© 2026 Bharat Nivora</p>
+<p>जनहित में एक डिजिटल पहल</p>
+</footer>
 </body>
 </html>
