@@ -25,17 +25,11 @@ button{background:#087b52;color:white;border:0;border-radius:6px}
 </form>
 <p id="message"></p>
 </div>
-<script>
-document.getElementById("registerForm").addEventListener("submit",function(e){
-e.preventDefault();
-document.getElementById("message").textContent="पंजीकरण सिस्टम जल्द सक्रिय होगा।";
-});
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-
 <script>
 const supabaseClient = window.supabase.createClient(
   "https://fvnmemyxcqkimjuluhdr.supabase.co",
-  sb_publishable_QqN7iLtkJd1YPFeVYbzYeg_AVb_X72Z
+  "sb_publishable_QqN7iLtkJd1YPFeVYbzYeg_AVb_X72Z"
 );
 
 document.getElementById("registerForm").addEventListener("submit", async function(e) {
@@ -52,23 +46,27 @@ document.getElementById("registerForm").addEventListener("submit", async functio
   button.disabled = true;
   message.textContent = "पंजीकरण हो रहा है...";
 
-  const { data, error } = await supabaseClient.auth.signUp({
-    email: email,
-    password: password,
-    options: {
-      data: {
-        full_name: name,
-        mobile: mobile
+  try {
+    const { data, error } = await supabaseClient.auth.signUp({
+      email: email,
+      password: password,
+      options: {
+        data: {
+          full_name: name,
+          mobile: mobile
+        }
       }
+    });
+
+    if (error) {
+      message.textContent = "त्रुटि: " + error.message;
+    } else {
+      message.textContent = "पंजीकरण सफल! ईमेल की पुष्टि करें, यदि माँगी जाए।";
     }
-  });
-
-  button.disabled = false;
-
-  if (error) {
-    message.textContent = "त्रुटि: " + error.message;
-  } else {
-    message.textContent = "पंजीकरण अनुरोध सफल! ईमेल की पुष्टि करें, यदि माँगी जाए।";
+  } catch (error) {
+    message.textContent = "समस्या: " + error.message;
+  } finally {
+    button.disabled = false;
   }
 });
 </script>
