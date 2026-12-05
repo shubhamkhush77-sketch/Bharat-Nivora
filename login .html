@@ -55,7 +55,7 @@ document.getElementById("loginForm").addEventListener("submit", async function(e
       message.textContent = "त्रुटि / Error: " + error.message;
     } else {
       message.textContent = "लॉगिन सफल! / Login successful!";
-      window.location.href = "dashboard.html";
+      window.location.href = "./dashboard.html";
     }
   } catch (error) {
     message.textContent = "समस्या / Problem: " + error.message;
