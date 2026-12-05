@@ -30,6 +30,47 @@ document.getElementById("registerForm").addEventListener("submit",function(e){
 e.preventDefault();
 document.getElementById("message").textContent="पंजीकरण सिस्टम जल्द सक्रिय होगा।";
 });
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script>
+const supabaseClient = window.supabase.createClient(
+  "https://fvnmemyxcqkimjuluhdr.supabase.co",
+  "APNI_PUBLISHABLE_KEY_YAHAN_DALO"
+);
+
+document.getElementById("registerForm").addEventListener("submit", async function(e) {
+  e.preventDefault();
+
+  const name = document.getElementById("name").value.trim();
+  const mobile = document.getElementById("mobile").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const password = document.getElementById("password").value;
+
+  const message = document.getElementById("message");
+  const button = this.querySelector("button");
+
+  button.disabled = true;
+  message.textContent = "पंजीकरण हो रहा है...";
+
+  const { data, error } = await supabaseClient.auth.signUp({
+    email: email,
+    password: password,
+    options: {
+      data: {
+        full_name: name,
+        mobile: mobile
+      }
+    }
+  });
+
+  button.disabled = false;
+
+  if (error) {
+    message.textContent = "त्रुटि: " + error.message;
+  } else {
+    message.textContent = "पंजीकरण अनुरोध सफल! ईमेल की पुष्टि करें, यदि माँगी जाए।";
+  }
+});
 </script>
 </body>
 </html>
